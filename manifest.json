@@ -1,0 +1,9 @@
+{
+  "name": "NEON SNAKE // VOID",
+  "short_name": "NEON SNAKE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030308",
+  "theme_color": "#05050a",
+  "orientation": "portrait"
+}
